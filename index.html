@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AEROVYX TECHNOLOGIES | IoT Healthcare Innovation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#00e0ff;
+    letter-spacing:2px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#fff;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00e0ff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1581594693702-fbdc51b2763b') center/cover fixed;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+}
+
+.hero h1{
+    font-size:52px;
+    background:linear-gradient(45deg,#00e0ff,#7c3aed);
+    -webkit-background-clip:text;
+    color:transparent;
+    animation:fadeIn 2s ease forwards;
+}
+
+.hero p{
+    max-width:750px;
+    margin:20px 0;
+    opacity:0;
+    animation:fadeUp 2s ease forwards 1s;
+}
+
+.btn{
+    padding:12px 25px;
+    background:linear-gradient(45deg,#00e0ff,#3b82f6);
+    border:none;
+    border-radius:30px;
+    color:#fff;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+/* ===== SECTION COMMON ===== */
+section{
+    padding:100px 8%;
+    text-align:center;
+}
+
+.section-title{
+    font-size:36px;
+    margin-bottom:40px;
+    color:#00e0ff;
+}
+
+/* ===== GLASS CARD ===== */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(12px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    background:rgba(0,224,255,0.08);
+}
+
+/* ===== FOUNDER SECTION ===== */
+.founder{
+    background:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1579154204601-01588f351e67') center/cover fixed;
+}
+
+.founder-box{
+    max-width:800px;
+    margin:auto;
+    background:rgba(255,255,255,0.05);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+}
+
+.founder h3{
+    font-size:28px;
+    margin-bottom:15px;
+    color:#00e0ff;
+}
+
+/* ===== CONTACT ===== */
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,textarea{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+footer{
+    background:#0b1120;
+    padding:30px;
+    font-size:14px;
+    opacity:0.7;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>AEROVYX TECHNOLOGIES</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Solutions</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Engineering Intelligent Healthcare Systems</h1>
+    <p>
+        AEROVYX TECHNOLOGIES pioneers IoT-powered respiratory monitoring and AI-driven predictive healthcare solutions designed to enhance patient safety and clinical efficiency.
+    </p>
+    <button class="btn">Explore Innovation</button>
+</section>
+
+<section id="about" class="reveal">
+    <h2 class="section-title">About AEROVYX</h2>
+    <p>
+        AEROVYX TECHNOLOGIES is a next-generation IoT healthcare startup focused on real-time patient monitoring, AI-based disease prediction, and smart medical device integration. 
+        Our mission is to build scalable, affordable, and life-saving intelligent healthcare ecosystems.
+    </p>
+</section>
+
+<section id="services" class="reveal">
+    <h2 class="section-title">Healthcare Solutions</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Smart Respiratory Monitoring</h3>
+            <p>Continuous breathing & oxygen tracking with IoT sensors.</p>
+        </div>
+        <div class="card">
+            <h3>AI Health Prediction</h3>
+            <p>Early detection of respiratory abnormalities using machine learning.</p>
+        </div>
+        <div class="card">
+            <h3>Cloud Monitoring Dashboard</h3>
+            <p>Remote real-time monitoring for hospitals & caregivers.</p>
+        </div>
+        <div class="card">
+            <h3>Embedded Medical Devices</h3>
+            <p>Reliable hardware-software integration for clinical systems.</p>
+        </div>
+    </div>
+</section>
+
+<section id="founder" class="founder reveal">
+    <h2 class="section-title">Founder</h2>
+    <div class="founder-box">
+        <h3>Gunalan Vijayakumar</h3>
+        <p>
+            Electrical and Electronics Engineer | IoT Innovator | Healthcare Technology Visionary
+        </p>
+        <br>
+        <p>
+            Gunalan is an engineering professional passionate about building human-centered intelligent healthcare systems. 
+            With expertise in IoT architecture, embedded systems, AI integration, and real-time monitoring platforms, 
+            he founded AEROVYX TECHNOLOGIES to revolutionize respiratory care using predictive analytics and connected medical devices.
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="reveal">
+    <h2 class="section-title">Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 AEROVYX TECHNOLOGIES | Founded by Gunalan Vijayakumar | Innovating Intelligent Healthcare
+</footer>
+
+<script>
+window.addEventListener('scroll', function(){
+    var reveals = document.querySelectorAll('.reveal');
+    for(var i=0; i<reveals.length; i++){
+        var windowHeight = window.innerHeight;
+        var elementTop = reveals[i].getBoundingClientRect().top;
+        if(elementTop < windowHeight - 100){
+            reveals[i].classList.add('active');
+        }
+    }
+});
+</script>
+
+</body>
+</html>
